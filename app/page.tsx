@@ -48,6 +48,19 @@ const projects = [
     visualMark: "M",
   },
   {
+    number: "05",
+    name: "BoholTambayan",
+    category: "BOHOL-WIDE STRANGER CHAT",
+    description: "A random stranger chat experience connecting people across Bohol through a simple online platform.",
+    stack: ["Random Chat", "Realtime Communication", "Web Platform"],
+    url: "https://boholtambayan.onrender.com",
+    source: "",
+    action: "Explore live project",
+    visual: "visual-bohol",
+    visualLabel: "MEET SOMEONE NEW IN BOHOL",
+    visualMark: "B",
+  },
+  {
     number: "04",
     name: "Campus Helmet Hub",
     category: "SERVICE BOOKING PLATFORM",
@@ -138,7 +151,7 @@ export default function Home() {
                   <div className="visual-bottomline"><span>INDEPENDENT DIGITAL PRODUCT</span><span>2026</span></div>
                 </div>
                 <div className="project-card-body">
-                  <div className="project-meta"><span>{project.number} / 04</span><span>{project.category}</span></div>
+                  <div className="project-meta"><span>{project.number} / 05</span><span>{project.category}</span></div>
                   <h3>{project.name}</h3>
                   <p>{project.description}</p>
                   <div className="project-tags">{project.stack.map((item) => <span key={item}>{item}</span>)}</div>
