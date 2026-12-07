@@ -559,3 +559,46 @@ a {
     align-items: flex-start;
   }
 }
+
+
+/* Selected work — editorial project showcase */
+.work-heading h2 { max-width: 650px; }
+.projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.project-card { min-width: 0; background: #fff; border: 1px solid #e6e6e6; transition: transform .3s ease, box-shadow .3s ease; }
+.project-card:hover { transform: translateY(-6px); box-shadow: 0 20px 55px rgba(0,0,0,.08); }
+.project-visual { min-height: 285px; padding: 19px 21px 15px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; position: relative; isolation: isolate; background: #111; color: #fff; }
+.project-visual::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .7; background-image: linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px); background-size: 32px 32px; mask-image: linear-gradient(to bottom, black, transparent); }
+.visual-cryxzz { background: radial-gradient(ellipse at 70% 50%, #453c75 0, #171523 42%, #09090d 100%); }
+.visual-kineti { background: radial-gradient(ellipse at 70% 50%, #526c5a 0, #202d25 42%, #101612 100%); }
+.visual-motocare { background: radial-gradient(ellipse at 70% 50%, #6c6254 0, #292722 42%, #111 100%); }
+.visual-helmet { background: radial-gradient(ellipse at 70% 50%, #64707b 0, #252c34 42%, #101317 100%); }
+.visual-topline, .visual-bottomline { display: flex; justify-content: space-between; gap: 10px; color: rgba(255,255,255,.64); font-size: 8px; letter-spacing: 1.3px; font-weight: 700; }
+.visual-art { min-height: 185px; display: flex; align-items: center; justify-content: center; position: relative; }
+.visual-mark { font-size: clamp(90px, 12vw, 155px); font-weight: 900; line-height: .8; letter-spacing: -.1em; color: rgba(255,255,255,.92); text-shadow: 0 12px 55px rgba(0,0,0,.22); z-index: 1; }
+.visual-caption { position: absolute; bottom: 4px; right: 0; font-size: 8px; letter-spacing: 2px; color: rgba(255,255,255,.72); font-weight: 700; }
+.visual-orbit { position: absolute; width: 185px; height: 185px; border: 1px solid rgba(255,255,255,.23); border-radius: 50%; transform: rotate(-28deg) scaleY(.55); }
+.orbit-two { width: 245px; height: 245px; transform: rotate(38deg) scaleY(.55); border-color: rgba(255,255,255,.13); }
+.project-card-body { padding: 25px 25px 23px; }
+.project-meta { display: flex; justify-content: space-between; gap: 12px; color: #888; font-size: 9px; letter-spacing: 1.1px; font-weight: 700; }
+.project-card-body h3 { margin: 17px 0 9px; font-size: clamp(25px, 3vw, 34px); letter-spacing: -1.6px; }
+.project-card-body > p { min-height: 66px; margin: 0; max-width: 470px; color: #737373; font-size: 13px; line-height: 1.8; }
+.project-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 19px; }
+.project-tags span { border: 1px solid #e7e7e7; padding: 7px 9px; color: #686868; font-size: 9px; }
+.project-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid #ededed; margin-top: 22px; padding-top: 17px; }
+.project-link { font-size: 11px; font-weight: 800; display: inline-flex; gap: 12px; align-items: center; }
+.project-link span { transition: transform .2s ease; }
+.project-link:hover span { transform: translate(3px, -3px); }
+.source-link { font-size: 10px; color: #777; }
+.project-status { font-size: 10px; color: #888; font-style: italic; }
+.social-links { display: flex; flex-wrap: wrap; gap: 25px; margin-top: 38px; }
+.social-links a { color: #bdbdbd; font-size: 12px; border-bottom: 1px solid #555; padding-bottom: 6px; transition: color .2s, border-color .2s; }
+.social-links a:hover { color: #fff; border-color: #fff; }
+
+@media (max-width: 760px) {
+  .projects-grid { grid-template-columns: 1fr; gap: 16px; }
+  .project-visual { min-height: 245px; }
+  .project-card-body { padding: 22px 19px; }
+  .project-card-body > p { min-height: auto; }
+  .project-meta { font-size: 8px; }
+  .social-links { gap: 18px; }
+}
