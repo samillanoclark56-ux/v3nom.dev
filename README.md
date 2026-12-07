@@ -1,8 +1,8 @@
 # V3NOM.DEV
 
-**Digital Solutions Studio**
+**Independent Digital Studio**
 
-We build digital experiences that move businesses forward.
+V3NOM.DEV is an independent digital studio building modern websites, web applications, and intelligent digital experiences.
 
 ## Services
 
@@ -11,9 +11,10 @@ We build digital experiences that move businesses forward.
 - AI Solutions
 - Digital Experiences
 
-## Technology
+## Tech Stack
 
 - Next.js
+- React
 - TypeScript
 - Tailwind CSS
 - Vercel
@@ -32,17 +33,15 @@ Run the development server:
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Development
+## Build
 
-Edit `src/app/page.tsx` to modify the homepage.
+```bash
+npm run build
+npm run start
+```
 
-Edit `src/app/globals.css` to customize global styles.
+---
 
-This repository contains the official V3NOM.DEV studio website.
-
-## Deployment
-
-The website is designed for deployment on Vercel.
-
+© 2026 V3NOM.DEV. All rights reserved.

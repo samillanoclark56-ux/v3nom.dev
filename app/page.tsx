@@ -1,69 +1,243 @@
-import Image from "next/image";
+const services = [
+  {
+    number: "01",
+    title: "Web Development",
+    description:
+      "Modern, responsive websites that help businesses build a strong and memorable digital presence.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+  },
+  {
+    number: "02",
+    title: "Web Applications",
+    description:
+      "Custom applications that simplify workflows, solve problems, and grow with your business.",
+    tags: ["React", "Supabase", "APIs"],
+  },
+  {
+    number: "03",
+    title: "AI Solutions",
+    description:
+      "Intelligent digital products and AI-powered experiences made for a changing world.",
+    tags: ["AI Integration", "LLMs", "Automation"],
+  },
+  {
+    number: "04",
+    title: "Digital Experiences",
+    description:
+      "Thoughtful interfaces that bring together usability, performance, and modern design.",
+    tags: ["UI/UX", "Responsive", "PWA"],
+  },
+];
+
+const projects = [
+  {
+    number: "01",
+    name: "CRYXZZ AI",
+    category: "ARTIFICIAL INTELLIGENCE",
+    description:
+      "An AI assistant platform exploring intelligent conversations and creative tools.",
+  },
+  {
+    number: "02",
+    name: "KinetiFind",
+    category: "WEB APPLICATION",
+    description:
+      "A fitness discovery and booking platform connecting people with gyms and coaches.",
+  },
+  {
+    number: "03",
+    name: "Driveway Delivery",
+    category: "DELIVERY TECHNOLOGY",
+    description:
+      "A digital solution concept for streamlining local delivery operations.",
+  },
+];
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
+    <main>
+      <header className="site-header">
+        <nav className="nav-container" aria-label="Main navigation">
+          <a href="#home" className="brand">
+            V3NOM<span>.DEV</span>
+          </a>
+          <div className="nav-links">
+            <a href="#services">Services</a>
+            <a href="#work">Our work</a>
+            <a href="#about">About</a>
+          </div>
+          <a href="#contact" className="nav-cta">
+            Let&apos;s talk <span>↗</span>
+          </a>
+        </nav>
+      </header>
+
+      <section id="home" className="hero section-container">
+        <div className="hero-top">
+          <span className="eyebrow">
+            <span className="status-dot" /> DIGITAL SOLUTIONS STUDIO
+          </span>
+          <span className="hero-location">INDEPENDENT STUDIO · PHILIPPINES</span>
+        </div>
+
+        <div className="hero-content">
+          <p className="hero-kicker">DESIGNING AND BUILDING FOR WHAT&apos;S NEXT.</p>
+          <h1>
+            We build
+            <br />
+            digital things
+            <br />
+            <span>that matter.</span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <div className="hero-bottom">
+            <p>
+              We design and develop modern websites, powerful applications,
+              and intelligent digital experiences that move businesses forward.
+            </p>
+            <a href="#work" className="primary-button">
+              Explore our work <span>↘</span>
+            </a>
+          </div>
+        </div>
+
+        <div className="hero-index">
+          <span>CREATIVITY × TECHNOLOGY</span>
+          <span>EST. 2026</span>
+        </div>
+      </section>
+
+      <section className="intro-section">
+        <div className="section-container intro-grid">
+          <span className="section-label">[ WHAT WE DO ]</span>
+          <h2>
+            Turning ideas into
+            <br />
+            <span>digital reality.</span>
+          </h2>
+          <p>
+            V3NOM.DEV is an independent digital solutions studio focused on
+            building useful, thoughtful, and accessible technology.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <section id="services" className="section-container content-section">
+        <div className="section-heading">
+          <div>
+            <span className="section-label">[ 01 — SERVICES ]</span>
+            <h2>What we do.</h2>
+          </div>
+          <p>
+            From the first idea to the final product, we build digital
+            solutions with purpose.
+          </p>
         </div>
-      </main>
-    </div>
+        <div className="services-grid">
+          {services.map((service) => (
+            <article className="service-card" key={service.number}>
+              <span className="card-number">{service.number}</span>
+              <div>
+                <h3>{service.title}</h3>
+                <p>{service.description}</p>
+              </div>
+              <div className="tag-list">
+                {service.tags.map((tag) => (
+                  <span key={tag}>{tag}</span>
+                ))}
+              </div>
+              <span className="card-arrow" aria-hidden="true">
+                ↗
+              </span>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="work" className="work-section">
+        <div className="section-container content-section">
+          <div className="section-heading">
+            <div>
+              <span className="section-label">[ 02 — SELECTED WORK ]</span>
+              <h2>Ideas in motion.</h2>
+            </div>
+            <p>
+              A look at the digital products and projects we&apos;re exploring
+              and building.
+            </p>
+          </div>
+          <div className="projects-list">
+            {projects.map((project) => (
+              <article className="project-row" key={project.number}>
+                <span className="project-number">{project.number}</span>
+                <div className="project-info">
+                  <span>{project.category}</span>
+                  <h3>{project.name}</h3>
+                  <p>{project.description}</p>
+                </div>
+                <span className="project-arrow" aria-hidden="true">
+                  ↗
+                </span>
+              </article>
+            ))}
+          </div>
+          <p className="work-note">
+            Selected concepts and products from the V3NOM.DEV ecosystem.
+          </p>
+        </div>
+      </section>
+
+      <section id="about" className="section-container about-section">
+        <span className="section-label">[ 03 — ABOUT THE STUDIO ]</span>
+        <div className="about-content">
+          <h2>
+            Small studio.
+            <br />
+            <span>Big ambitions.</span>
+          </h2>
+          <div>
+            <p>
+              We believe great technology starts with a simple idea and the
+              determination to make it real.
+            </p>
+            <p>
+              V3NOM.DEV brings together design, development, and innovation to
+              create meaningful digital solutions for people and businesses.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" className="contact-section">
+        <div className="section-container contact-content">
+          <span className="section-label">[ 04 — START A PROJECT ]</span>
+          <h2>
+            Have an idea?
+            <br />
+            <span>Let&apos;s build it.</span>
+          </h2>
+          <p>
+            Have a project in mind or need a digital solution for your business?
+            Tell us what you&apos;re working on.
+          </p>
+          <a href="mailto:hello@v3nom.dev" className="contact-button">
+            hello@v3nom.dev <span>↗</span>
+          </a>
+          <p className="contact-note">
+            Update this email address with your preferred business email before
+            launch.
+          </p>
+        </div>
+      </section>
+
+      <footer className="site-footer">
+        <div className="section-container footer-content">
+          <a href="#home" className="brand footer-brand">
+            V3NOM<span>.DEV</span>
+          </a>
+          <p>Building what comes next.</p>
+          <span>© 2026 V3NOM.DEV. All rights reserved.</span>
+        </div>
+      </footer>
+    </main>
   );
 }
