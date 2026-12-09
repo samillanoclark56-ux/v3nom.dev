@@ -1,5 +1,3 @@
-"use client";
-
 const services = [
   { number: "01", title: "Web Development", description: "Modern, responsive websites that help businesses build a strong and memorable digital presence.", tags: ["Next.js", "TypeScript", "Tailwind CSS"] },
   { number: "02", title: "Web Applications", description: "Custom applications that simplify workflows, solve problems, and grow with your business.", tags: ["React", "Supabase", "APIs"] },
@@ -17,9 +15,6 @@ const projects = [
     url: "https://cryxzz-ai1.vercel.app/",
     source: "",
     action: "Explore live project",
-    visual: "visual-cryxzz",
-    visualLabel: "YOUR IDEAS. INTELLIGENCE, UNLEASHED.",
-    visualMark: "C",
   },
   {
     number: "02",
@@ -30,9 +25,6 @@ const projects = [
     url: "https://kinetifind-csx631j7p-samillanoclark56-8121.vercel.app/index.html",
     source: "https://github.com/samillanoclark56-ux/KinetiFind",
     action: "Explore live project",
-    visual: "visual-kineti",
-    visualLabel: "FIND YOUR NEXT MOVE",
-    visualMark: "K",
   },
   {
     number: "03",
@@ -43,12 +35,9 @@ const projects = [
     url: "",
     source: "",
     action: "",
-    visual: "visual-motocare",
-    visualLabel: "MAINTENANCE, MADE SMARTER",
-    visualMark: "M",
   },
   {
-    number: "05",
+    number: "04",
     name: "BoholTambayan",
     category: "BOHOL-WIDE STRANGER CHAT",
     description: "A random stranger chat experience connecting people across Bohol through a simple online platform.",
@@ -56,12 +45,9 @@ const projects = [
     url: "https://boholtambayan.onrender.com",
     source: "",
     action: "Explore live project",
-    visual: "visual-bohol",
-    visualLabel: "MEET SOMEONE NEW IN BOHOL",
-    visualMark: "B",
   },
   {
-    number: "04",
+    number: "05",
     name: "Campus Helmet Hub",
     category: "SERVICE BOOKING PLATFORM",
     description: "A helmet-cleaning service platform with customer bookings, payment options, support, and cleaning progress updates.",
@@ -69,9 +55,6 @@ const projects = [
     url: "https://campus-helmet-hub.onrender.com/",
     source: "",
     action: "Explore live project",
-    visual: "visual-helmet",
-    visualLabel: "A CLEANER RIDE STARTS HERE",
-    visualMark: "H",
   },
 ];
 
@@ -137,21 +120,12 @@ export default function Home() {
             <div><span className="section-label">[ 02 — SELECTED WORK ]</span><h2>Made to move<br />things forward.</h2></div>
             <p>A selection of digital products and prototypes from the V3NOM.DEV ecosystem. Each project starts with a problem worth solving.</p>
           </div>
-          <div className="projects-grid">
+          <div className="projects-list">
             {projects.map((project) => (
-              <article className="project-card" key={project.number}>
-                <div className={`project-visual ${project.visual}`}>
-                  <div className="visual-topline"><span>V3NOM.DEV / PROJECT {project.number}</span><span>↗</span></div>
-                  <div className="visual-art">
-                    <span className="visual-orbit orbit-one" />
-                    <span className="visual-orbit orbit-two" />
-                    <span className="visual-mark">{project.visualMark}</span>
-                    <span className="visual-caption">{project.visualLabel}</span>
-                  </div>
-                  <div className="visual-bottomline"><span>INDEPENDENT DIGITAL PRODUCT</span><span>2026</span></div>
-                </div>
-                <div className="project-card-body">
-                  <div className="project-meta"><span>{project.number} / 05</span><span>{project.category}</span></div>
+              <article className="project-row" key={project.number}>
+                <span className="project-number">{project.number}</span>
+                <div className="project-info">
+                  <span className="project-category">{project.category}</span>
                   <h3>{project.name}</h3>
                   <p>{project.description}</p>
                   <div className="project-tags">{project.stack.map((item) => <span key={item}>{item}</span>)}</div>
@@ -160,6 +134,7 @@ export default function Home() {
                     {project.source ? <a className="source-link" href={project.source} target="_blank" rel="noreferrer">Source code ↗</a> : null}
                   </div>
                 </div>
+                <span className="project-arrow" aria-hidden="true">↗</span>
               </article>
             ))}
           </div>
